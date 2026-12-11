@@ -1,5 +1,10 @@
 # ☕ Java Prosits
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
+![ESPRIT](https://img.shields.io/badge/ESPRIT-E30613?style=for-the-badge)
+![Prosits](https://img.shields.io/badge/prosits-10-blue?style=for-the-badge)
+
 ```
        ,___,
        (O,O)     < Hoo's ready for the next prosit?
